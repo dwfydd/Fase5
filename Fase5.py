@@ -1,5 +1,3 @@
-
-
 class Articulo:
 
     def __init__(self, cod_art, nombre, stock_act, stock_min):
